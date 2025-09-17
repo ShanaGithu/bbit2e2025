@@ -1,0 +1,7 @@
+# Git Workflow
+1. git init
+2. git add .
+3. git commit -m "Initial commit with email validation and user list"
+4. git remote add origin <your-repo-link>
+5. git branch -M main
+6. git push -u origin main
